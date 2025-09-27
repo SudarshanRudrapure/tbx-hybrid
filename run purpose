@@ -1,0 +1,25 @@
+conda activate tbx-hybrid
+cd "C:\Users\sudar\OneDrive\Desktop\Major Project TB\tbx-hybrid"
+
+streamlit run deployment/app_streamlit.py --server.headless true
+
+
+
+conda activate tbx-hybrid
+cd "C:\Users\sudar\OneDrive\Desktop\Major Project TB\tbx-hybrid"
+streamlit run deployment/app_streamlit.py
+
+
+
+
+conda activate tbx-hybrid
+cd "C:\Users\sudar\OneDrive\Desktop\Major Project TB\tbx-hybrid"
+streamlit run deployment/app_streamlit.py
+
+
+python src/gradcam.py
+python -m src.gradcam
+
+
+streamlit run deployment/app_streamlit.py
+streamlit run deployment/app_streamlit.py
