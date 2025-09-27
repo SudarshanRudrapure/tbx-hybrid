@@ -1,0 +1,20 @@
+name: tbx-hybrid
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - timm
+    - albumentations
+    - opencv-python
+    - scikit-learn
+    - pandas
+    - matplotlib
+    - tqdm
+    - pillow
+    - segmentation-models-pytorch==0.3.2
+    - efficientnet-pytorch
+    - grad-cam
+    - tensorboard
+    - streamlit
